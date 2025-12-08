@@ -12,13 +12,11 @@ Hi there! 👋 <br>I’m H.Hezari — a passionate front-end developer currently
 ![](https://nirzak-streak-stats.vercel.app/?user=hamidreza-hezari&theme=midnight-purple&hide_border=false)<br/>
 ![](https://github-readme-stats.vercel.app/api/top-langs/?username=hamidreza-hezari&theme=midnight-purple&hide_border=false&include_all_commits=true&count_private=true&layout=compact)
 
+### 🔝 Top Contributed Repo
+![](https://github-contributor-stats.vercel.app/api?username=hamidreza-hezari&limit=5&theme=midnight-purple&combine_all_yearly_contributions=true)
+
 ## 🏆 GitHub Trophies
 ![](https://github-profile-trophy.vercel.app/?username=hamidreza-hezari&theme=midnight-purple&no-frame=false&no-bg=false&margin-w=4)
 
 ### ✍️ Random Dev Quote
-![](https://quotes-github-readme.vercel.app/api?type=horizontal&theme=gruvbox)
-
-### 🔝 Top Contributed Repo
-![](https://github-contributor-stats.vercel.app/api?username=hamidreza-hezari&limit=5&theme=midnight-purple&combine_all_yearly_contributions=true)
-
-<!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
+![](https://quotes-github-readme.vercel.app/api?type=vetical&theme=tokyonight)

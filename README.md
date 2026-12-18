@@ -1,22 +1,90 @@
-# 💫 About Me:
-Hi there! 👋 <br>I’m H.Hezari — a passionate front-end developer currently specializing in React.JS, React Native, and Next.JS.<br>I enjoy building performant, scalable, and user-friendly web and mobile applications.<br>When I’m not coding, I’m often diving into the latest UI/UX trends or optimizing existing projects for better user experience.<br>Outside work, I’m a fan of little side-projects that push my skills further.<br><br>💡 I’m always open to collaborating, learning new tech stacks, and contributing to open-source.
+<div align="center">
+  <h1>Hamidreza Hezari</h1>
+  <p>
+    <strong>Senior Frontend Engineer | React · Next.js · TypeScript</strong><br>
+    NYC, USA
+  </p>
+  <p>
+    <a href="https://hrh-portfolio.vercel.app">Portfolio</a>
+    &nbsp;·&nbsp;
+    <a href="https://www.linkedin.com/in/hamidreza-hezari">LinkedIn</a>
+    &nbsp;·&nbsp;
+    <a href="mailto:hmd.hezari@gmail.com">Email</a>
+    &nbsp;·&nbsp;
+    <a href="https://github.com/hamidreza-hezari/cv-needed-files/blob/main/Hamid-Hezari-CV.pdf">CV</a>
+  </p>
+</div>
 
+For 6+ years I have built and owned production applications in FinTech, real-time social, and e-commerce. I lead the architecture end to end: domain boundaries, rendering strategy, data flow and caching, authentication and money-movement safety, performance, and SEO. I work with product, design, and backend to turn unclear requirements into shipped features.
 
-## 🌐 Socials:
-[![Instagram](https://img.shields.io/badge/Instagram-%23E4405F.svg?logo=Instagram&logoColor=white)](https://instagram.com/hamid.hzr) [![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/hamidreza-hezari) [![Stack Overflow](https://img.shields.io/badge/-Stackoverflow-FE7A16?logo=stack-overflow&logoColor=white)](https://stackoverflow.com/users/23765908) [![email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:hmd.hezari@gmail.com) 
+I have led and managed frontend developers, set code review, testing, and CI standards, and built AI-assisted workflows — agent skills, coding rules, and review checks — that keep a large codebase consistent.
 
-# 💻 Tech Stack:
-![GraphQL](https://img.shields.io/badge/-GraphQL-E10098?style=for-the-badge&logo=graphql&logoColor=white) ![HTML5](https://img.shields.io/badge/html5-%23E34F26.svg?style=for-the-badge&logo=html5&logoColor=white) ![JavaScript](https://img.shields.io/badge/javascript-%23323330.svg?style=for-the-badge&logo=javascript&logoColor=%23F7DF1E) ![TypeScript](https://img.shields.io/badge/typescript-%23007ACC.svg?style=for-the-badge&logo=typescript&logoColor=white) ![Apollo-GraphQL](https://img.shields.io/badge/-ApolloGraphQL-311C87?style=for-the-badge&logo=apollo-graphql) ![JWT](https://img.shields.io/badge/JWT-black?style=for-the-badge&logo=JSON%20web%20tokens) ![MUI](https://img.shields.io/badge/MUI-%230081CB.svg?style=for-the-badge&logo=mui&logoColor=white) ![Mantine](https://img.shields.io/badge/Mantine-ffffff?style=for-the-badge&logo=Mantine&logoColor=339af0) ![Next JS](https://img.shields.io/badge/Next-black?style=for-the-badge&logo=next.js&logoColor=white) ![Nx](https://img.shields.io/badge/nx-143055?style=for-the-badge&logo=nx&logoColor=white) ![React](https://img.shields.io/badge/react-%2320232a.svg?style=for-the-badge&logo=react&logoColor=%2361DAFB) ![React Native](https://img.shields.io/badge/react_native-%2320232a.svg?style=for-the-badge&logo=react&logoColor=%2361DAFB) ![React Query](https://img.shields.io/badge/-React%20Query-FF4154?style=for-the-badge&logo=react%20query&logoColor=white) ![Redux](https://img.shields.io/badge/redux-%23593d88.svg?style=for-the-badge&logo=redux&logoColor=white) ![React Hook Form](https://img.shields.io/badge/React%20Hook%20Form-%23EC5990.svg?style=for-the-badge&logo=reacthookform&logoColor=white) ![React Router](https://img.shields.io/badge/React_Router-CA4245?style=for-the-badge&logo=react-router&logoColor=white) ![Styled Components](https://img.shields.io/badge/styled--components-DB7093?style=for-the-badge&logo=styled-components&logoColor=white) ![TailwindCSS](https://img.shields.io/badge/tailwindcss-%2338B2AC.svg?style=for-the-badge&logo=tailwind-css&logoColor=white) ![Webpack](https://img.shields.io/badge/webpack-%238DD6F9.svg?style=for-the-badge&logo=webpack&logoColor=black) ![Adobe Photoshop](https://img.shields.io/badge/adobe%20photoshop-%2331A8FF.svg?style=for-the-badge&logo=adobe%20photoshop&logoColor=white) ![Adobe XD](https://img.shields.io/badge/Adobe%20XD-470137?style=for-the-badge&logo=Adobe%20XD&logoColor=#FF61F6) ![Figma](https://img.shields.io/badge/figma-%23F24E1E.svg?style=for-the-badge&logo=figma&logoColor=white) ![Storybook](https://img.shields.io/badge/-Storybook-FF4785?style=for-the-badge&logo=storybook&logoColor=white) ![GitHub](https://img.shields.io/badge/github-%23121011.svg?style=for-the-badge&logo=github&logoColor=white) ![Git](https://img.shields.io/badge/git-%23F05033.svg?style=for-the-badge&logo=git&logoColor=white) ![Sentry](https://img.shields.io/badge/sentry-%23362D59.svg?style=for-the-badge&logo=sentry&logoColor=white) ![Jest](https://img.shields.io/badge/-jest-%23C21325?style=for-the-badge&logo=jest&logoColor=white) ![Jira](https://img.shields.io/badge/jira-%230A0FFF.svg?style=for-the-badge&logo=jira&logoColor=white) ![Notion](https://img.shields.io/badge/Notion-%23000000.svg?style=for-the-badge&logo=notion&logoColor=white)
-# 📊 GitHub Stats:
-![](https://github-readme-stats.vercel.app/api?username=hamidreza-hezari&theme=midnight-purple&hide_border=false&include_all_commits=true&count_private=true)<br/>
-![](https://nirzak-streak-stats.vercel.app/?user=hamidreza-hezari&theme=midnight-purple&hide_border=false)<br/>
-![](https://github-readme-stats.vercel.app/api/top-langs/?username=hamidreza-hezari&theme=midnight-purple&hide_border=false&include_all_commits=true&count_private=true&layout=compact)
+*Open to senior frontend roles where architecture, product quality, and performance matter.*
 
-### 🔝 Top Contributed Repo
-![](https://github-contributor-stats.vercel.app/api?username=hamidreza-hezari&limit=5&theme=midnight-purple&combine_all_yearly_contributions=true)
+## Selected work
 
-## 🏆 GitHub Trophies
-![](https://github-profile-trophy.vercel.app/?username=hamidreza-hezari&theme=midnight-purple&no-frame=false&no-bg=false&margin-w=4)
+Live demos of how I approach complex frontend problems. More on the [portfolio](https://hrh-portfolio.vercel.app/projects).
 
-### ✍️ Random Dev Quote
-![](https://quotes-github-readme.vercel.app/api?type=vetical&theme=tokyonight)
+### [Stock Market Terminal](https://hrh-portfolio.vercel.app/projects/marketops-terminal/terminal)
+
+Realtime market dashboard: Web Workers, high-frequency data and UI updates, normalized state, and virtualized data surfaces.
+
+`Next.js` `React 19` `TypeScript` `Zustand` `TanStack Virtual`
+
+### [E-Commerce Studio](https://hrh-portfolio.vercel.app/projects/commerceops-studio/catalog)
+
+Catalog rendering, multi-step checkout forms, admin data grids, and an accessibility-conscious business UI.
+
+`Next.js` `React 19` `TypeScript` `MUI` `React Hook Form` `Zod`
+
+### [Nearby Social Platform](https://hrh-portfolio.vercel.app/projects/nearby-social/discover)
+
+Realtime messaging, optimistic social interactions, map-based discovery, and a mixed rendering strategy.
+
+`Next.js` `React 19` `TypeScript` `HeroUI` `Tailwind CSS` `Zustand`
+
+## Experience
+
+**Lead Frontend Engineer · XPay Exchange**<br>*Aug 2026 – Present · Crypto exchange*
+
+I lead the frontend and two other developers on a Persian RTL crypto exchange: React and TypeScript on Vite and TanStack Router, connected to the Flutter mobile shell through validated deep links. The architecture is domain-aligned, with idempotent trade and deposit submits, authentication, and a TanStack Query data layer. The headless Next.js marketing site, integrating WordPress with .NET APIs, reaches 95+ Lighthouse scores.
+
+**Lead Frontend Engineer · Actimeety**<br>*Aug 2023 – Feb 2026 · Real-time social platform · Remote*
+
+I led frontend architecture and two other developers for a real-time social platform: feed discovery, activity creation, profiles, following, messaging, maps, comments, and partner matching. Next.js and TypeScript in an Nx monorepo, with PPR and SSR for discoverable pages, CSR for messaging, Apollo GraphQL and WebSockets, a MUI design system in Storybook, and a mobile-first PWA. I set code review, ESLint rules, and an integration-first testing strategy.
+
+**Frontend Developer · SalaTech**<br>*Feb 2023 – Aug 2023 · E-commerce*
+
+I built the React storefront — listing, search and filters, product detail, cart, and checkout — with design and backend in Agile sprints. I raised checkout completion by 18% by reworking cart and checkout UX, cut page load time by 48% and lifted Lighthouse scores to 90+ with code splitting and leaner bundles, and grew organic traffic by 27% with technical SEO.
+
+**Frontend Developer · Beranus**<br>*Dec 2020 – Sep 2022 · Agency client projects*
+
+I moved client products from CMS builds to React: e-commerce storefronts, corporate platforms, and admin dashboards. Accessible form and checkout flows reduced user errors and drop-off by 30%. I owned Core Web Vitals and performance budgets on interaction-heavy sites.
+
+**Web Developer · BartarWeb Co.**<br>*2019 – 2020 · Business and marketing sites*
+
+I built WordPress and WooCommerce sites with custom themes, technical SEO, and campaign landing pages tracked with Google Analytics, Tag Manager, and A/B-tested calls to action.
+
+## Skills
+
+**Frontend**<br>React · Next.js (App Router) · TypeScript · JavaScript · HTML · CSS · Tailwind CSS · mobile-first · i18n · RTL
+
+**Data & state**<br>TanStack Query · TanStack Router · Apollo GraphQL · REST · Axios · OpenAPI · WebSockets · Zustand · Redux · Context · state machines · React Hook Form · Zod
+
+**Architecture**<br>Domain-aligned modules · feature-sliced design · Nx · SOLID · MUI · Storybook · API contracts
+
+**Rendering & performance**<br>React Server Components · SSR · SSG · ISR · PPR · Core Web Vitals · virtualization · Web Workers · PWA · technical SEO
+
+**Quality & security**<br>Jest · React Testing Library · ESLint · CI/CD · Sentry · authentication · JWT · 2FA · RBAC · idempotent requests · accessibility
+
+**Tooling**<br>Vite · Webpack · Docker · Git · GitHub · GitLab · Figma
+
+**AI-assisted engineering**<br>Cursor · Claude Code · agent skills · coding rules · review against team standards
+
+## Education
+
+**B.Sc. Architecture** — Islamic Azad University, 2014 – 2018
+
+**Certifications**<br>Next.js App Router — Vercel, Dec 2025<br>Claude — Anthropic, Jul 2026
+
+**Languages**<br>Persian (native) · English (advanced)
